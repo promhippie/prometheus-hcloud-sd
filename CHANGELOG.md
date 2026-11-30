@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.37.1](https://github.com/promhippie/prometheus-hcloud-sd/compare/v2.37.0...v2.37.1) (2026-11-30)
+
+### Bugfixes
+
+* **build:** pass GOARM for arm/v6 and arm/v7 docker builds ([e4a1fd0](https://github.com/promhippie/prometheus-hcloud-sd/commit/e4a1fd0df9fda3a144cc3db9783f8d7adb77bd93))
+
+### Dependencies
+
+* **mise:** update dependency cosign to v3.1.5 ([#696](https://github.com/promhippie/prometheus-hcloud-sd/issues/696)) ([021061c](https://github.com/promhippie/prometheus-hcloud-sd/commit/021061cc90c4c334a1a2b9567cf70aef7db9c438))
+* **mise:** update dependency cosign to v3.1.6 ([#698](https://github.com/promhippie/prometheus-hcloud-sd/issues/698)) ([086bc2f](https://github.com/promhippie/prometheus-hcloud-sd/commit/086bc2fc85829d9f0db8c1b59c17440b650b9035))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.0 ([#700](https://github.com/promhippie/prometheus-hcloud-sd/issues/700)) ([71766c1](https://github.com/promhippie/prometheus-hcloud-sd/commit/71766c145bf7d38b912485116600f9d35981e61f))
+* **mise:** update dependency hugo to v0.171.0 ([#701](https://github.com/promhippie/prometheus-hcloud-sd/issues/701)) ([7a57e56](https://github.com/promhippie/prometheus-hcloud-sd/commit/7a57e569f6f23f23aff8dffe8576001f14de1013))
+* **mise:** update dependency prek to v0.5.12 ([#699](https://github.com/promhippie/prometheus-hcloud-sd/issues/699)) ([8a16f7f](https://github.com/promhippie/prometheus-hcloud-sd/commit/8a16f7f5b13c3dcd531dedac72ecbacb255e2afe))
+
 ## [2.37.0](https://github.com/promhippie/prometheus-hcloud-sd/compare/v2.36.0...v2.37.0) (2026-11-23)
 
 ### Features

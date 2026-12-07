@@ -1,5 +1,23 @@
 # Changelog
 
+## [2.38.0](https://github.com/promhippie/prometheus-hcloud-sd/compare/v2.37.1...v2.38.0) (2026-12-07)
+
+### Bugfixes
+
+* **deps:** update alpine:3.25 docker digest to 6944791 ([#707](https://github.com/promhippie/prometheus-hcloud-sd/issues/707)) ([ae17645](https://github.com/promhippie/prometheus-hcloud-sd/commit/ae176453c1aa20bb5998a257b8fe22dad7c0ab6c))
+
+### Dependencies
+
+* **minor:** update alpine docker tag to v3.25 ([#705](https://github.com/promhippie/prometheus-hcloud-sd/issues/705)) ([d7c70b2](https://github.com/promhippie/prometheus-hcloud-sd/commit/d7c70b2b4655a58af230bacbd90d45bcbab996a5))
+* **minor:** update module github.com/hetznercloud/hcloud-go/v2 to v2.54.0 ([#704](https://github.com/promhippie/prometheus-hcloud-sd/issues/704)) ([57824ec](https://github.com/promhippie/prometheus-hcloud-sd/commit/57824ec14003d5c04378aa7ac0082a8332b952fb))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.2 ([#708](https://github.com/promhippie/prometheus-hcloud-sd/issues/708)) ([75158a5](https://github.com/promhippie/prometheus-hcloud-sd/commit/75158a5296047adab18e2dbd9ce8839e3b8b57b2))
+* **mise:** update dependency goreleaser to v2.20.4 ([#706](https://github.com/promhippie/prometheus-hcloud-sd/issues/706)) ([9c55dc7](https://github.com/promhippie/prometheus-hcloud-sd/commit/9c55dc74da9d1f045b5fc5f6eecd7453ff4af20c))
+* **mise:** update dependency goreleaser to v2.20.5 ([#710](https://github.com/promhippie/prometheus-hcloud-sd/issues/710)) ([655cf3e](https://github.com/promhippie/prometheus-hcloud-sd/commit/655cf3ed088560746ac0fcc50194269cb59e507a))
+* **mise:** update dependency hugo to v0.171.1 ([#709](https://github.com/promhippie/prometheus-hcloud-sd/issues/709)) ([309b886](https://github.com/promhippie/prometheus-hcloud-sd/commit/309b886ff8babfc31953d0c2b132cff522debede))
+* **mise:** update dependency prek to v0.6.0 ([#702](https://github.com/promhippie/prometheus-hcloud-sd/issues/702)) ([cdaa556](https://github.com/promhippie/prometheus-hcloud-sd/commit/cdaa5560a7daadbcef046532aae95a565ea45d14))
+* **mise:** update dependency prek to v0.6.1 ([#711](https://github.com/promhippie/prometheus-hcloud-sd/issues/711)) ([a4ba3fe](https://github.com/promhippie/prometheus-hcloud-sd/commit/a4ba3fee4919767575ba395bda2759a6b63fd955))
+* **mise:** update dependency task to v3.55.0 ([#703](https://github.com/promhippie/prometheus-hcloud-sd/issues/703)) ([af98bfd](https://github.com/promhippie/prometheus-hcloud-sd/commit/af98bfd6ac33be11e2db85e0fe6542fbbab29cf5))
+
 ## [2.37.1](https://github.com/promhippie/prometheus-hcloud-sd/compare/v2.37.0...v2.37.1) (2026-11-30)
 
 ### Bugfixes

@@ -1,5 +1,28 @@
 # Changelog
 
+## [2.39.0](https://github.com/promhippie/prometheus-hcloud-sd/compare/v2.38.0...v2.39.0) (2026-12-15)
+
+### Bugfixes
+
+* **deps:** update golang:1.27.5-alpine docker digest to 116c17d ([#720](https://github.com/promhippie/prometheus-hcloud-sd/issues/720)) ([943bf87](https://github.com/promhippie/prometheus-hcloud-sd/commit/943bf87b449b64aeacc7d2be7ae81cf55875e0a5))
+
+### Dependencies
+
+* **minor:** update module github.com/urfave/cli/v3 to v3.15.0 ([#722](https://github.com/promhippie/prometheus-hcloud-sd/issues/722)) ([bcd0bf6](https://github.com/promhippie/prometheus-hcloud-sd/commit/bcd0bf6761911860765380b90a366d760018b628))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.3 ([#718](https://github.com/promhippie/prometheus-hcloud-sd/issues/718)) ([8c0ce2b](https://github.com/promhippie/prometheus-hcloud-sd/commit/8c0ce2ba570b28683a550fa00c6d2e60e6b74653))
+* **mise:** update dependency github:sass/dart-sass to v1.109.0 ([#715](https://github.com/promhippie/prometheus-hcloud-sd/issues/715)) ([216c7c9](https://github.com/promhippie/prometheus-hcloud-sd/commit/216c7c9fe1dc0d584361544c88305f87cb85da0f))
+* **mise:** update dependency go to v1.27.5 ([#713](https://github.com/promhippie/prometheus-hcloud-sd/issues/713)) ([ae9c2b3](https://github.com/promhippie/prometheus-hcloud-sd/commit/ae9c2b3acc14786ad43d269014be654114bbea33))
+* **mise:** update dependency golangci-lint to v2.16.0 ([#717](https://github.com/promhippie/prometheus-hcloud-sd/issues/717)) ([b1a5ad0](https://github.com/promhippie/prometheus-hcloud-sd/commit/b1a5ad0159e5a18c4e51d81e07bc809da49fe1bb))
+* **mise:** update dependency goreleaser to v2.20.6 ([#719](https://github.com/promhippie/prometheus-hcloud-sd/issues/719)) ([dceb851](https://github.com/promhippie/prometheus-hcloud-sd/commit/dceb85139fa38db1101d915c9ada8a0904f71394))
+* **mise:** update dependency hugo to v0.171.2 ([#712](https://github.com/promhippie/prometheus-hcloud-sd/issues/712)) ([9cf08f7](https://github.com/promhippie/prometheus-hcloud-sd/commit/9cf08f7126aef143d1e72b3c6bc91e65c582f47a))
+* **mise:** update dependency hugo to v0.172.0 ([#716](https://github.com/promhippie/prometheus-hcloud-sd/issues/716)) ([ca96e88](https://github.com/promhippie/prometheus-hcloud-sd/commit/ca96e88b85926c6979516194b160735fc5d68041))
+* **mise:** update dependency hugo to v0.172.1 ([#721](https://github.com/promhippie/prometheus-hcloud-sd/issues/721)) ([1a5fcb2](https://github.com/promhippie/prometheus-hcloud-sd/commit/1a5fcb2b30884ad48324b5b303a75800e88a1fd4))
+* **mise:** update dependency hugo to v0.172.2 ([#723](https://github.com/promhippie/prometheus-hcloud-sd/issues/723)) ([b223e69](https://github.com/promhippie/prometheus-hcloud-sd/commit/b223e6940ac52a41015ca8800acd877a800a705b))
+* **mise:** update dependency hugo to v0.172.3 ([#726](https://github.com/promhippie/prometheus-hcloud-sd/issues/726)) ([ce5fa2d](https://github.com/promhippie/prometheus-hcloud-sd/commit/ce5fa2dfcd3d8bd327b9c3112a01f7321cdf1a3d))
+* **patch:** update golang docker tag to v1.27.5 ([#714](https://github.com/promhippie/prometheus-hcloud-sd/issues/714)) ([661ec6f](https://github.com/promhippie/prometheus-hcloud-sd/commit/661ec6f5122fb61caac950cb7c9e9bc3daf535e8))
+* **patch:** update module github.com/urfave/cli/v3 to v3.15.1 ([#724](https://github.com/promhippie/prometheus-hcloud-sd/issues/724)) ([1ff1106](https://github.com/promhippie/prometheus-hcloud-sd/commit/1ff1106fb6549e87cb1d776dec52e4cbbc0dfd05))
+* **patch:** update module github.com/urfave/cli/v3 to v3.15.2 ([#725](https://github.com/promhippie/prometheus-hcloud-sd/issues/725)) ([0c26d7b](https://github.com/promhippie/prometheus-hcloud-sd/commit/0c26d7ba36f1863777aa000db42a13925d6ee248))
+
 ## [2.38.0](https://github.com/promhippie/prometheus-hcloud-sd/compare/v2.37.1...v2.38.0) (2026-12-07)
 
 ### Bugfixes

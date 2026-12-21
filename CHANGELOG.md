@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.40.0](https://github.com/promhippie/prometheus-hcloud-sd/compare/v2.39.0...v2.40.0) (2026-12-21)
+
+### Bugfixes
+
+* **deps:** update docker digests ([#728](https://github.com/promhippie/prometheus-hcloud-sd/issues/728)) ([5ff7ee5](https://github.com/promhippie/prometheus-hcloud-sd/commit/5ff7ee57b6a4370950c1e4ae98628c186481b684))
+* **deps:** update golang:1.27.5-alpine docker digest to 5f45016 ([#729](https://github.com/promhippie/prometheus-hcloud-sd/issues/729)) ([02cf607](https://github.com/promhippie/prometheus-hcloud-sd/commit/02cf607847f78fc3c19ef89b3117beaa86eabaad))
+* **deps:** update golang:1.27.5-alpine docker digest to 8a75a68 ([#731](https://github.com/promhippie/prometheus-hcloud-sd/issues/731)) ([88e7a55](https://github.com/promhippie/prometheus-hcloud-sd/commit/88e7a55aed4cccecd4dfea9e6a77b7ce4bce67e2))
+
+### Dependencies
+
+* **minor:** update module github.com/urfave/cli/v3 to v3.16.0 ([#734](https://github.com/promhippie/prometheus-hcloud-sd/issues/734)) ([e81676f](https://github.com/promhippie/prometheus-hcloud-sd/commit/e81676fb2eff34ba9e197d41f337457c076d2b7d))
+* **mise:** update dependency cosign to v3.1.7 ([#732](https://github.com/promhippie/prometheus-hcloud-sd/issues/732)) ([de2151a](https://github.com/promhippie/prometheus-hcloud-sd/commit/de2151a86ea855919d0ab53ea6343264d0fd7dc6))
+* **mise:** update dependency github:sass/dart-sass to v2 ([#730](https://github.com/promhippie/prometheus-hcloud-sd/issues/730)) ([1f97b73](https://github.com/promhippie/prometheus-hcloud-sd/commit/1f97b737acc5c8c55347c3ed4dc2ee8be3b0e7f6))
+* **mise:** update dependency github:sass/dart-sass to v2.2.0 ([#735](https://github.com/promhippie/prometheus-hcloud-sd/issues/735)) ([b9ae13e](https://github.com/promhippie/prometheus-hcloud-sd/commit/b9ae13e4490f1c8f90434f1095d52f5a4630f4e1))
+* **mise:** update dependency hugo to v0.172.4 ([#733](https://github.com/promhippie/prometheus-hcloud-sd/issues/733)) ([eee4198](https://github.com/promhippie/prometheus-hcloud-sd/commit/eee41985584d0d57f35a80b941b53103bee78f68))
+* **mise:** update dependency prek to v0.6.2 ([#736](https://github.com/promhippie/prometheus-hcloud-sd/issues/736)) ([6683c1f](https://github.com/promhippie/prometheus-hcloud-sd/commit/6683c1f261769666f4dea3133885376bf9e5f050))
+
 ## [2.39.0](https://github.com/promhippie/prometheus-hcloud-sd/compare/v2.38.0...v2.39.0) (2026-12-15)
 
 ### Bugfixes

@@ -1,5 +1,21 @@
 # Changelog
 
+## [2.41.0](https://github.com/promhippie/prometheus-hcloud-sd/compare/v2.40.0...v2.41.0) (2026-12-28)
+
+### Dependencies
+
+* **minor:** update module github.com/prometheus/common to v0.75.0 ([#742](https://github.com/promhippie/prometheus-hcloud-sd/issues/742)) ([93c9072](https://github.com/promhippie/prometheus-hcloud-sd/commit/93c9072314476beb1b51773e55724ec184a1ba7b))
+* **minor:** update module github.com/urfave/cli/v3 to v3.17.0 ([#745](https://github.com/promhippie/prometheus-hcloud-sd/issues/745)) ([deeb7f7](https://github.com/promhippie/prometheus-hcloud-sd/commit/deeb7f746ff579a7c7b6a13c7d9fbbab785ea46a))
+* **mise:** update dependency github:sass/dart-sass to v2.3.0 ([#738](https://github.com/promhippie/prometheus-hcloud-sd/issues/738)) ([81cce7c](https://github.com/promhippie/prometheus-hcloud-sd/commit/81cce7c3a6c711607154ef8ab5d099a2235655a4))
+* **mise:** update dependency goreleaser to v2.20.7 ([#739](https://github.com/promhippie/prometheus-hcloud-sd/issues/739)) ([f32f211](https://github.com/promhippie/prometheus-hcloud-sd/commit/f32f211fe9bd6ae369a8d658f8c9570c030e7756))
+* **mise:** update dependency hugo to v0.173.0 ([d28d040](https://github.com/promhippie/prometheus-hcloud-sd/commit/d28d04042fc25de3ebef9808be22c08b7495ffbe))
+* **mise:** update dependency hugo to v0.173.1 ([#743](https://github.com/promhippie/prometheus-hcloud-sd/issues/743)) ([89b5e30](https://github.com/promhippie/prometheus-hcloud-sd/commit/89b5e307cc97257b3d17f1a943a148bc2efdd6d3))
+* **mise:** update dependency hugo to v0.173.2 ([#746](https://github.com/promhippie/prometheus-hcloud-sd/issues/746)) ([fb0b571](https://github.com/promhippie/prometheus-hcloud-sd/commit/fb0b571e0249d4fb66df8cd98d8750a7318d170f))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.1 ([0ea5f82](https://github.com/promhippie/prometheus-hcloud-sd/commit/0ea5f829147576f1d9866b78b527d976f59addf8))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.2 ([#740](https://github.com/promhippie/prometheus-hcloud-sd/issues/740)) ([b2ad394](https://github.com/promhippie/prometheus-hcloud-sd/commit/b2ad3946802235a0929a34ece2fc6b0a23d9d7be))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.3 ([#744](https://github.com/promhippie/prometheus-hcloud-sd/issues/744)) ([37d4bce](https://github.com/promhippie/prometheus-hcloud-sd/commit/37d4bce67fa8b4bab8491b12005cd19c9a39b055))
+* **patch:** update module github.com/urfave/cli/v3 to v3.17.1 ([#747](https://github.com/promhippie/prometheus-hcloud-sd/issues/747)) ([de99396](https://github.com/promhippie/prometheus-hcloud-sd/commit/de99396780e6d3e0cd96f2d09b8fa1682d30efa1))
+
 ## [2.40.0](https://github.com/promhippie/prometheus-hcloud-sd/compare/v2.39.0...v2.40.0) (2026-12-21)
 
 ### Bugfixes
